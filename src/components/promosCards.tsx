@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import promosImg from '../../public/assets/promos/promos1.webp'
 import promosImg2 from '../../public/assets/promos/promos2.webp'
+import promosImg3 from '../../public/assets/promos/promos3.webp'
 import Image from "next/image";
 
 const STORAGE_KEY = "relode-popup-last-shown"
@@ -53,7 +54,7 @@ export default function PromosCards() {
         </button>
 
         <div className=" text-center">
-          <Image className="w-full rounded-2xl" src={promosImg2.src} alt="" width={400} height={400} ></Image>
+          <Image className="w-full rounded-2xl" src={promosImg3.src} alt="" width={400} height={400} ></Image>
         </div>
       </div>
     </div>
